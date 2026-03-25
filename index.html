@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maya's SAT Blueprint - Varsity Tutors</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Device Toggle Bar -->
+  <div class="device-toggle-bar">
+    <div class="device-toggle">
+      <button class="device-btn device-btn-active" data-device="desktop">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="3" width="20" height="14" rx="2"/>
+          <line x1="8" y1="21" x2="16" y2="21"/>
+          <line x1="12" y1="17" x2="12" y2="21"/>
+        </svg>
+        Desktop
+      </button>
+      <button class="device-btn" data-device="mobile">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="5" y="2" width="14" height="20" rx="2"/>
+          <line x1="12" y1="18" x2="12" y2="18"/>
+        </svg>
+        Mobile
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Preview Frame (wraps page content in mobile mode) -->
+  <div class="preview-frame">
+
+  <!-- Top Navbar -->
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <div class="navbar-brand">
+        <svg class="owl-icon" viewBox="0 0 32 32" width="28" height="28">
+          <circle cx="16" cy="16" r="15" fill="#43a047"/>
+          <circle cx="11" cy="13" r="4" fill="white"/>
+          <circle cx="21" cy="13" r="4" fill="white"/>
+          <circle cx="11" cy="13" r="2" fill="#2d6a4f"/>
+          <circle cx="21" cy="13" r="2" fill="#2d6a4f"/>
+          <path d="M13 20 Q16 24 19 20" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span class="brand-text">Varsity Tutors</span>
+      </div>
+      <div class="navbar-right">
+        <svg class="lock-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#666" stroke-width="2">
+          <rect x="3" y="11" width="18" height="11" rx="2"/>
+          <path d="M7 11V7a5 5 0 0110 0v4"/>
+        </svg>
+        <span class="secure-text">Secure Checkout</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="page-container">
+
+    <!-- Left Sidebar -->
+    <aside class="left-sidebar">
+      <div class="advisor-card">
+        <div class="advisor-photo-wrapper">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=500&fit=crop&crop=face" alt="Jordan - Academic Advisor" class="advisor-photo">
+          <button class="play-btn" aria-label="Play video">
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="#444">
+              <polygon points="8,5 20,12 8,19"/>
+            </svg>
+          </button>
+          <div class="advisor-badge">
+            <span class="green-dot"></span>
+            Your Advisor
+          </div>
+        </div>
+        <p class="advisor-name"><strong>Jordan</strong> · Academic Advisor</p>
+      </div>
+
+      <div class="talk-card">
+        <div class="talk-card-inner">
+          <div class="talk-icon">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="#43a047">
+              <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/>
+            </svg>
+          </div>
+          <div class="talk-text">
+            <span class="talk-title">Talk to an Advisor</span>
+            <span class="talk-subtitle">Live video. Ask anything.</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Center Content -->
+    <section class="center-content">
+      <div class="blueprint-header">
+        <h1 class="blueprint-title">Maya's SAT Blueprint</h1>
+        <p class="blueprint-subtitle">A personalized path from 1180 to 1400+</p>
+      </div>
+
+      <div class="tab-bar">
+        <button class="tab">Success Story</button>
+        <button class="tab">Top Tutors</button>
+        <button class="tab">Sample Plan</button>
+        <button class="tab">Why Varsity Tutors</button>
+        <button class="tab tab-active">Typical Session</button>
+      </div>
+
+      <div class="content-card">
+        <h2 class="content-heading">Session Summaries</h2>
+        <p class="content-text">Lorem ipsum dolor sit amet consectetur. Eros viverra ullamcorper vitae massa.</p>
+
+        <div class="session-nav-layout">
+          <nav class="session-nav">
+            <button class="session-nav-btn session-nav-btn-active" data-target="panel-chapterization">Chapterization</button>
+            <button class="session-nav-btn" data-target="panel-learning">How you learned</button>
+            <button class="session-nav-btn" data-target="panel-moments">Key Moments</button>
+          </nav>
+
+          <div class="carousel-dots">
+            <span class="carousel-dot carousel-dot-active" data-index="0"></span>
+            <span class="carousel-dot" data-index="1"></span>
+            <span class="carousel-dot" data-index="2"></span>
+          </div>
+
+          <div class="session-panels">
+
+        <!-- Card 1: Chapterization -->
+        <div id="panel-chapterization" class="sub-card sub-card-active chapterization-card">
+          <span class="ch-label">A TYPICAL TUTORING SESSION</span>
+          <h3 class="ch-title">Chapterization</h3>
+          <p class="ch-subtitle">A visual map of the session, broken into focused learning segments to quickly jump back to the most impactful moments.</p>
+
+          <div class="ch-cards">
+
+            <div class="ch-card ch-card-purple">
+              <div class="ch-card-media">
+                <img src="https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?w=400&h=240&fit=crop" alt="Tutoring session - Reading Nonfiction">
+                <div class="ch-card-play">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="white"><polygon points="8,5 20,12 8,19"/></svg>
+                </div>
+                <span class="ch-card-badge ch-badge-purple">Chapter 1</span>
+              </div>
+              <div class="ch-card-body">
+                <span class="ch-card-pill ch-pill-purple">Exploring Nonfiction: Reading Tricks</span>
+                <h4 class="ch-card-title">Reading Nonfiction: Writing Tricks</h4>
+                <ul class="ch-card-list">
+                  <li>Coral used features, text structures, & reading strategies to discuss how authors select their writing strategies.</li>
+                  <li>Coral asked insightful questions about the texts.</li>
+                </ul>
+                <button class="ch-cta ch-cta-purple">Explore This Chapter</button>
+              </div>
+            </div>
+
+            <div class="ch-card ch-card-teal">
+              <div class="ch-card-media">
+                <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=400&h=240&fit=crop" alt="Tutoring session - Homophones">
+                <div class="ch-card-play">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="white"><polygon points="8,5 20,12 8,19"/></svg>
+                </div>
+                <span class="ch-card-badge ch-badge-teal">Chapter 2</span>
+              </div>
+              <div class="ch-card-body">
+                <span class="ch-card-pill ch-pill-teal">Discovering Homophones</span>
+                <h4 class="ch-card-title">Discovering Homophones</h4>
+                <ul class="ch-card-list">
+                  <li>Coral accurately matched homophones and distinguished between commonly confused words.</li>
+                  <li>Minigames</li>
+                </ul>
+                <button class="ch-cta ch-cta-teal">Explore This Chapter</button>
+              </div>
+            </div>
+
+            <div class="ch-card ch-card-green">
+              <div class="ch-card-media">
+                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&h=240&fit=crop" alt="Tutoring session - Prefixes and Suffixes">
+                <div class="ch-card-play">
+                  <svg viewBox="0 0 24 24" width="22" height="22" fill="white"><polygon points="8,5 20,12 8,19"/></svg>
+                </div>
+                <span class="ch-card-badge ch-badge-green">Chapter 3</span>
+              </div>
+              <div class="ch-card-body">
+                <div class="ch-card-title-row">
+                  <span class="ch-card-pill ch-pill-green">Exploring Prefixes and Suffixes</span>
+                  <span class="ch-lesson-tag">Tier 1&nbsp;&nbsp;<span class="ch-tag-dot">●</span></span>
+                </div>
+                <h4 class="ch-card-title">Exploring Prefixes and Suffixes</h4>
+                <ul class="ch-card-list">
+                  <li>Coral learned to modify words by using prefixes (like "un-" and "re-") and suffixes ("-ing," "-tion").</li>
+                  <li>Understanding the role of a prefix that can change a word's meaning and creating new words was learned.</li>
+                  <li>Coral practiced new words from root words and base words and is now able to decode and read complex words.</li>
+                </ul>
+                <button class="ch-cta ch-cta-green">Explore This Chapter</button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Card 2: How You Learned -->
+        <div id="panel-learning" class="sub-card learning-card">
+          <h3 class="learning-title">How you learned, Isabella Osowski</h3>
+
+          <div class="learning-energy-section">
+            <div class="gauge-wrapper">
+              <p class="gauge-label">Your learning energy</p>
+              <div class="gauge">
+                <svg viewBox="0 0 200 120" class="gauge-svg">
+                  <path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="#e8e8e8" stroke-width="16" stroke-linecap="round"/>
+                  <path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="url(#gaugeGrad)" stroke-width="16" stroke-linecap="round" stroke-dasharray="251" stroke-dashoffset="40"/>
+                  <defs>
+                    <linearGradient id="gaugeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#f59e0b"/>
+                      <stop offset="30%" stop-color="#10b981"/>
+                      <stop offset="70%" stop-color="#06b6d4"/>
+                      <stop offset="100%" stop-color="#0ea5e9"/>
+                    </linearGradient>
+                  </defs>
+                  <line x1="100" y1="100" x2="135" y2="40" stroke="#1a1a1a" stroke-width="3" stroke-linecap="round"/>
+                  <circle cx="100" cy="100" r="6" fill="#1a1a1a"/>
+                </svg>
+                <span class="gauge-value">84%</span>
+              </div>
+              <p class="gauge-description">You kept working through problems and showed your thinking, even when some parts felt challenging.</p>
+            </div>
+
+            <div class="stats-wrapper">
+              <div class="stat-row">
+                <span class="stat-name">Sharing Ideas</span>
+                <div class="stat-bar-track"><div class="stat-bar-fill stat-bar-blue" style="width:86%"></div></div>
+                <span class="stat-value">86%</span>
+              </div>
+              <div class="stat-row">
+                <span class="stat-name">Staying on track</span>
+                <div class="stat-bar-track"><div class="stat-bar-fill stat-bar-green" style="width:82%"></div></div>
+                <span class="stat-value">82%</span>
+              </div>
+              <div class="stat-row">
+                <span class="stat-name">Asking &amp; exploring</span>
+                <div class="stat-bar-track"><div class="stat-bar-fill stat-bar-orange" style="width:67%"></div></div>
+                <span class="stat-value">67%</span>
+              </div>
+              <div class="stat-row">
+                <span class="stat-name">Working through</span>
+                <div class="stat-bar-track"><div class="stat-bar-fill stat-bar-teal" style="width:83%"></div></div>
+                <span class="stat-value">83%</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="learning-bottom">
+            <div class="learning-accomplished">
+              <h4 class="learning-section-title">What you accomplished</h4>
+              <p class="learning-section-text">The student demonstrated strong engagement during the session, actively participating in problem-solving and asking insightful questions to deepen understanding. They showed great focus and persistence, working through complex physics problems with determination and curiosity.</p>
+            </div>
+            <div class="learning-next">
+              <h4 class="learning-section-title">Try these next time</h4>
+              <ul class="learning-next-list">
+                <li>Explain your thinking aloud.</li>
+                <li>Break down complex problems.</li>
+                <li>Use diagrams for clarity.</li>
+                <li>Ask for clarification early.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Key Moments of Learning -->
+        <div id="panel-moments" class="sub-card moments-card">
+          <h3 class="moments-title">Key Moments of Learning</h3>
+          <p class="moments-subtitle">A quick, teacher-driven snapshot of the most impactful student breakthroughs from the session.</p>
+
+          <div class="moments-grid">
+            <div class="moment-item moment-purple">
+              <span class="moment-label">KEY MOMENT</span>
+              <span class="moment-number">#01</span>
+              <p class="moment-quote">"Free body diagram?"</p>
+              <p class="moment-desc">The student began analyzing forces on objects, marking a key shift toward physics problem-solving skills.</p>
+            </div>
+            <div class="moment-item moment-teal">
+              <span class="moment-label">KEY MOMENT</span>
+              <span class="moment-number">#02</span>
+              <p class="moment-quote">"Oh, you just divide the f g by 9.8."</p>
+              <p class="moment-desc">The student demonstrated understanding of gravitational force calculations with growing confidence.</p>
+            </div>
+            <div class="moment-item moment-green">
+              <span class="moment-label">KEY MOMENT</span>
+              <span class="moment-number">#03</span>
+              <p class="moment-quote">"Theta is equal to cosine inverse of 0.3."</p>
+              <p class="moment-desc">A breakthrough in applying trigonometric concepts to physics problems independently.</p>
+            </div>
+            <div class="moment-item moment-blue">
+              <span class="moment-label">KEY MOMENT</span>
+              <span class="moment-number">#04</span>
+              <p class="moment-quote">"So f t is equal to 65 newtons."</p>
+              <p class="moment-desc">The student successfully solved a complete tension force problem from start to finish.</p>
+            </div>
+            <div class="moment-item moment-lime">
+              <span class="moment-label">KEY MOMENT</span>
+              <span class="moment-number">#05</span>
+              <p class="moment-quote">"So point two nine kilograms?"</p>
+              <p class="moment-desc">Self-checking calculations showed strong problem-solving habits developing throughout the session.</p>
+            </div>
+          </div>
+        </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Right Sidebar -->
+    <aside class="right-sidebar">
+      <div class="pricing-card">
+        <div class="pricing-header">
+          <span class="personalized-label">PERSONALIZED FOR MAYA</span>
+          <div class="price-row">
+            <span class="price-amount">$349</span>
+            <span class="price-period">/mo</span>
+          </div>
+          <span class="price-hours">4 hours/mo</span>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-pill">
+            <svg class="feature-check" viewBox="0 0 20 20" width="14" height="14">
+              <circle cx="10" cy="10" r="10" fill="#43a047"/>
+              <polyline points="6,10 9,13 14,7" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Weekly Tutoring Sessions</span>
+          </div>
+          <div class="feature-pill">
+            <svg class="feature-check" viewBox="0 0 20 20" width="14" height="14">
+              <circle cx="10" cy="10" r="10" fill="#43a047"/>
+              <polyline points="6,10 9,13 14,7" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Comprehensive Diagnostic</span>
+          </div>
+          <div class="feature-pill">
+            <svg class="feature-check" viewBox="0 0 20 20" width="14" height="14">
+              <circle cx="10" cy="10" r="10" fill="#43a047"/>
+              <polyline points="6,10 9,13 14,7" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Custom Study Plan</span>
+          </div>
+          <div class="feature-pill">
+            <svg class="feature-check" viewBox="0 0 20 20" width="14" height="14">
+              <circle cx="10" cy="10" r="10" fill="#43a047"/>
+              <polyline points="6,10 9,13 14,7" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Progress Tracking</span>
+          </div>
+          <div class="feature-pill">
+            <svg class="feature-check" viewBox="0 0 20 20" width="14" height="14">
+              <circle cx="10" cy="10" r="10" fill="#43a047"/>
+              <polyline points="6,10 9,13 14,7" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Practice Tests &amp; Assignments</span>
+          </div>
+          <div class="feature-pill">
+            <svg class="feature-check" viewBox="0 0 20 20" width="14" height="14">
+              <circle cx="10" cy="10" r="10" fill="#43a047"/>
+              <polyline points="6,10 9,13 14,7" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <span>Flexible Scheduling</span>
+          </div>
+        </div>
+
+        <hr class="pricing-divider">
+
+        <div class="enrollment-section">
+          <span class="enrollment-label">COMPLETE ENROLLMENT</span>
+          <div class="secure-payment-row">
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="#666" stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2"/>
+              <path d="M7 11V7a5 5 0 0110 0v4"/>
+            </svg>
+            <a href="#" class="secure-payment-link">Secure Payment</a>
+          </div>
+
+          <div class="payment-buttons">
+            <button class="payment-btn payment-btn-credit">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="white">
+                <rect x="1" y="4" width="22" height="16" rx="3" fill="none" stroke="white" stroke-width="1.5"/>
+                <line x1="1" y1="10" x2="23" y2="10" stroke="white" stroke-width="1.5"/>
+              </svg>
+              Credit Card
+            </button>
+            <button class="payment-btn payment-btn-apple">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="#000">
+                <path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/>
+              </svg>
+              Apple Pay
+            </button>
+            <button class="payment-btn payment-btn-google">
+              <svg viewBox="0 0 24 24" width="18" height="18">
+                <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/>
+                <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+                <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
+              </svg>
+              Google Pay
+            </button>
+            <button class="payment-btn payment-btn-paypal">
+              <svg viewBox="0 0 24 24" width="18" height="18">
+                <path d="M7.076 21.337H2.47a.641.641 0 01-.633-.74L4.944.901C5.026.382 5.474 0 5.998 0h7.46c2.57 0 4.578.543 5.69 1.81 1.01 1.15 1.304 2.42 1.012 4.287-.023.143-.047.288-.077.437-.983 5.05-4.349 6.797-8.647 6.797H9.603c-.536 0-.99.394-1.073.926l-.855 5.42a.642.642 0 01-.633.54l.034.12z" fill="#253B80"/>
+                <path d="M18.594 7.2c-.985 5.048-4.35 6.8-8.647 6.8H8.113c-.536 0-.99.393-1.073.925l-1.072 6.8a.533.533 0 00.527.618h3.695c.468 0 .866-.34.94-.802l.038-.203.745-4.726.048-.26a.948.948 0 01.936-.803h.59c3.82 0 6.81-1.55 7.685-6.036.366-1.873.177-3.437-.793-4.535a3.77 3.77 0 00-1.084-.778z" fill="#179BD7"/>
+              </svg>
+              PayPal
+            </button>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- Mobile Fixed Bottom Pricing Bar -->
+  <div class="mobile-bottom-bar">
+    <div class="mobile-bottom-top">
+      <span class="mobile-bottom-price">$349</span>
+      <span class="mobile-bottom-guarantee">Satisfaction guaranteed</span>
+    </div>
+    <button class="mobile-bottom-cta">Get Started — $349</button>
+    <div class="mobile-bottom-payments">
+      <button class="mobile-pay-btn mobile-pay-apple">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="#fff">
+          <path d="M17.05 20.28c-.98.95-2.05.8-3.08.35-1.09-.46-2.09-.48-3.24 0-1.44.62-2.2.44-3.06-.35C2.79 15.25 3.51 7.59 9.05 7.31c1.35.07 2.29.74 3.08.8 1.18-.24 2.31-.93 3.57-.84 1.51.12 2.65.72 3.4 1.8-3.12 1.87-2.38 5.98.48 7.13-.57 1.5-1.31 2.99-2.54 4.09zM12.03 7.25c-.15-2.23 1.66-4.07 3.74-4.25.29 2.58-2.34 4.5-3.74 4.25z"/>
+        </svg>
+        Apple Pay
+      </button>
+      <button class="mobile-pay-btn mobile-pay-card">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#fff" stroke-width="1.5">
+          <rect x="1" y="4" width="22" height="16" rx="3"/>
+          <line x1="1" y1="10" x2="23" y2="10"/>
+        </svg>
+        Card
+      </button>
+    </div>
+  </div>
+
+  </div><!-- /.preview-frame -->
+
+  <script>
+    (function() {
+      var navBtns = document.querySelectorAll('.session-nav-btn');
+      var panels = document.querySelectorAll('.session-panels .sub-card');
+      var dots = document.querySelectorAll('.carousel-dot');
+      var panelsContainer = document.querySelector('.session-panels');
+      var scrollTimeout;
+
+      function isMobilePreview() {
+        return document.querySelector('.preview-frame').classList.contains('preview-mobile');
+      }
+
+      function setActivePanel(index) {
+        navBtns.forEach(function(b) { b.classList.remove('session-nav-btn-active'); });
+        navBtns[index].classList.add('session-nav-btn-active');
+
+        dots.forEach(function(d) { d.classList.remove('carousel-dot-active'); });
+        dots[index].classList.add('carousel-dot-active');
+
+        if (!isMobilePreview()) {
+          panels.forEach(function(card) { card.classList.remove('sub-card-active'); });
+          panels[index].classList.add('sub-card-active');
+        }
+      }
+
+      navBtns.forEach(function(btn, i) {
+        btn.addEventListener('click', function() {
+          setActivePanel(i);
+        });
+      });
+
+      dots.forEach(function(dot) {
+        dot.addEventListener('click', function() {
+          var idx = parseInt(dot.dataset.index);
+          setActivePanel(idx);
+          panels[idx].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
+        });
+      });
+
+      panelsContainer.addEventListener('scroll', function() {
+        if (!isMobilePreview()) return;
+        clearTimeout(scrollTimeout);
+        scrollTimeout = setTimeout(function() {
+          var containerLeft = panelsContainer.scrollLeft;
+          var containerWidth = panelsContainer.offsetWidth;
+          var idx = Math.round(containerLeft / containerWidth);
+          idx = Math.max(0, Math.min(idx, panels.length - 1));
+          setActivePanel(idx);
+        }, 50);
+      });
+
+      // Device toggle (Desktop / Mobile)
+      document.querySelectorAll('.device-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          document.querySelectorAll('.device-btn').forEach(function(b) {
+            b.classList.remove('device-btn-active');
+          });
+          btn.classList.add('device-btn-active');
+
+          var frame = document.querySelector('.preview-frame');
+          if (btn.dataset.device === 'mobile') {
+            frame.classList.add('preview-mobile');
+            document.body.classList.add('mobile-preview-active');
+            var activeIdx = 0;
+            navBtns.forEach(function(b, i) {
+              if (b.classList.contains('session-nav-btn-active')) activeIdx = i;
+            });
+            requestAnimationFrame(function() {
+              panels[activeIdx].scrollIntoView({ block: 'nearest', inline: 'start' });
+            });
+          } else {
+            frame.classList.remove('preview-mobile');
+            document.body.classList.remove('mobile-preview-active');
+            var activeIdx = 0;
+            navBtns.forEach(function(b, i) {
+              if (b.classList.contains('session-nav-btn-active')) activeIdx = i;
+            });
+            panels.forEach(function(card) { card.classList.remove('sub-card-active'); });
+            panels[activeIdx].classList.add('sub-card-active');
+          }
+        });
+      });
+    })();
+  </script>
+
+</body>
+</html>
