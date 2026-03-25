@@ -39,15 +39,7 @@
   <nav class="navbar">
     <div class="navbar-inner">
       <div class="navbar-brand">
-        <svg class="owl-icon" viewBox="0 0 32 32" width="28" height="28">
-          <circle cx="16" cy="16" r="15" fill="#43a047"/>
-          <circle cx="11" cy="13" r="4" fill="white"/>
-          <circle cx="21" cy="13" r="4" fill="white"/>
-          <circle cx="11" cy="13" r="2" fill="#2d6a4f"/>
-          <circle cx="21" cy="13" r="2" fill="#2d6a4f"/>
-          <path d="M13 20 Q16 24 19 20" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round"/>
-        </svg>
-        <span class="brand-text">Varsity Tutors</span>
+        <img src="vt-logo.svg" alt="Varsity Tutors" class="navbar-logo">
       </div>
       <div class="navbar-right">
         <svg class="lock-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="#666" stroke-width="2">
@@ -58,6 +50,30 @@
       </div>
     </div>
   </nav>
+
+  <!-- Mobile Advisor Bar -->
+  <div class="mobile-advisor-bar">
+    <div class="mobile-advisor-left">
+      <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=500&fit=crop&crop=face" alt="Jordan" class="mobile-advisor-photo">
+      <div class="mobile-advisor-info">
+        <div class="mobile-advisor-name-row">
+          <span class="mobile-advisor-name">Jordan</span>
+          <span class="mobile-advisor-role">Academic Advisor</span>
+        </div>
+        <span class="mobile-advisor-status">
+          <span class="mobile-advisor-dot"></span>
+          Available now
+        </span>
+      </div>
+    </div>
+    <button class="mobile-advisor-talk-btn">
+      <svg viewBox="0 0 24 24" width="16" height="16" fill="none">
+        <rect x="2" y="4" width="20" height="13" rx="2" stroke="white" stroke-width="2"/>
+        <circle cx="12" cy="10.5" r="2.5" stroke="white" stroke-width="1.5" fill="none"/>
+      </svg>
+      Talk
+    </button>
+  </div>
 
   <!-- Main Content -->
   <main class="page-container">
@@ -83,13 +99,14 @@
       <div class="talk-card">
         <div class="talk-card-inner">
           <div class="talk-icon">
-            <svg viewBox="0 0 24 24" width="20" height="20" fill="#43a047">
-              <path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none">
+              <circle cx="12" cy="12" r="11" fill="#218EFF"/>
+              <path d="M12 12c1.66 0 3-1.34 3-3s-1.34-3-3-3-3 1.34-3 3 1.34 3 3 3zm0 1.5c-2 0-6 1-6 3v1.5h12v-1.5c0-2-4-3-6-3z" fill="white"/>
             </svg>
           </div>
           <div class="talk-text">
             <span class="talk-title">Talk to an Advisor</span>
-            <span class="talk-subtitle">Live video. Ask anything.</span>
+            <span class="talk-subtitle">Live video · Ask anything</span>
           </div>
         </div>
       </div>
@@ -103,16 +120,114 @@
       </div>
 
       <div class="tab-bar">
-        <button class="tab">Success Story</button>
+        <button class="tab tab-active">Success Story</button>
         <button class="tab">Top Tutors</button>
         <button class="tab">Sample Plan</button>
         <button class="tab">Why Varsity Tutors</button>
-        <button class="tab tab-active">Typical Session</button>
+        <button class="tab">Session Summary</button>
       </div>
 
-      <div class="content-card">
-        <h2 class="content-heading">Session Summaries</h2>
-        <p class="content-text">Lorem ipsum dolor sit amet consectetur. Eros viverra ullamcorper vitae massa.</p>
+      <div class="content-card success-story-card tab-panel" data-tab="Success Story">
+
+        <!-- Horizontal Student Name Pills (desktop) -->
+        <div class="student-pills">
+          <button class="student-pill student-pill-active">Alex M.</button>
+          <button class="student-pill">Sarah T.</button>
+          <button class="student-pill">David R.</button>
+          <button class="student-pill">Emma L.</button>
+          <button class="student-pill">Marcus J.</button>
+        </div>
+
+        <!-- Mobile Testimonial Carousel -->
+        <div class="testimonial-carousel">
+          <div class="testimonial-carousel-track">
+            <!-- Slides are injected by JS from the students data -->
+          </div>
+          <div class="testimonial-carousel-nav">
+            <button class="testimonial-carousel-arrow testimonial-carousel-prev" aria-label="Previous testimonial">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="testimonial-carousel-dots"></div>
+            <button class="testimonial-carousel-arrow testimonial-carousel-next" aria-label="Next testimonial">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 6 15 12 9 18"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="success-story-layout">
+
+          <!-- Left: Testimonial Quote -->
+          <div class="testimonial-column">
+            <div class="testimonial-stars">
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="#f59e0b"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="#f59e0b"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="#f59e0b"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="#f59e0b"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
+              <svg viewBox="0 0 20 20" width="16" height="16" fill="#f59e0b"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>
+            </div>
+
+            <blockquote class="testimonial-quote">
+              "My son was stuck at an 1120 and feeling defeated. Within weeks of working with his Varsity Tutors tutor, he found strategies that actually clicked. The personalized approach made all the difference — he walked into test day calm and confident."
+            </blockquote>
+
+            <div class="testimonial-author">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop&crop=face" alt="Alex M." class="testimonial-avatar">
+              <div class="testimonial-author-info">
+                <span class="testimonial-author-name">Alex M.</span>
+                <span class="testimonial-author-role">Varsity Tutors Parent</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Score & Chart -->
+          <div class="score-column">
+            <div class="score-section">
+              <div class="score-details">
+                <div class="score-improvement">
+                  <span class="score-number">260</span>
+                  <span class="score-plus-sign">+</span>
+                  <span class="score-label">points</span>
+                </div>
+                <div class="score-range">
+                  <span class="score-from">1120</span>
+                  <span class="score-arrow">→</span>
+                  <span class="score-to">1380</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="chart-section">
+              <h3 class="chart-title">SAT Score Progression</h3>
+              <div class="chart-wrapper">
+                <svg viewBox="0 0 520 160" class="progression-chart" preserveAspectRatio="xMidYMid meet">
+                  <line x1="40" y1="130" x2="500" y2="130" stroke="#e5e7eb" stroke-width="1"/>
+                  <line x1="40" y1="100" x2="500" y2="100" stroke="#e5e7eb" stroke-width="0.5" stroke-dasharray="4"/>
+                  <line x1="40" y1="70" x2="500" y2="70" stroke="#e5e7eb" stroke-width="0.5" stroke-dasharray="4"/>
+                  <line x1="40" y1="40" x2="500" y2="40" stroke="#e5e7eb" stroke-width="0.5" stroke-dasharray="4"/>
+
+                  <polyline class="chart-line" points="60,115 175,105 290,95 405,70 480,35" fill="none" stroke="#218EFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+                  <circle class="chart-dot" cx="60" cy="115" r="5" fill="#fff" stroke="#218EFF" stroke-width="2"/>
+                  <circle class="chart-dot" cx="175" cy="105" r="5" fill="#fff" stroke="#218EFF" stroke-width="2"/>
+                  <circle class="chart-dot" cx="290" cy="95" r="5" fill="#fff" stroke="#218EFF" stroke-width="2"/>
+                  <circle class="chart-dot" cx="405" cy="70" r="5" fill="#fff" stroke="#218EFF" stroke-width="2"/>
+                  <circle class="chart-dot chart-dot-final" cx="480" cy="35" r="6" fill="#218EFF" stroke="#fff" stroke-width="2"/>
+
+                  <text x="60" y="148" text-anchor="middle" fill="#999" font-size="11" font-family="Inter, sans-serif">Wk 3</text>
+                  <text x="175" y="148" text-anchor="middle" fill="#999" font-size="11" font-family="Inter, sans-serif">Wk 6</text>
+                  <text x="290" y="148" text-anchor="middle" fill="#999" font-size="11" font-family="Inter, sans-serif">Wk 9</text>
+                  <text x="405" y="148" text-anchor="middle" fill="#999" font-size="11" font-family="Inter, sans-serif">Wk 12</text>
+                  <text x="480" y="148" text-anchor="middle" fill="#999" font-size="11" font-family="Inter, sans-serif">Final</text>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="content-card tab-panel" data-tab="Session Summary" style="display:none;">
 
         <div class="session-nav-layout">
           <nav class="session-nav">
@@ -121,80 +236,105 @@
             <button class="session-nav-btn" data-target="panel-moments">Key Moments</button>
           </nav>
 
-          <div class="carousel-dots">
-            <span class="carousel-dot carousel-dot-active" data-index="0"></span>
-            <span class="carousel-dot" data-index="1"></span>
-            <span class="carousel-dot" data-index="2"></span>
-          </div>
-
           <div class="session-panels">
 
         <!-- Card 1: Chapterization -->
         <div id="panel-chapterization" class="sub-card sub-card-active chapterization-card">
-          <span class="ch-label">A TYPICAL TUTORING SESSION</span>
           <h3 class="ch-title">Chapterization</h3>
           <p class="ch-subtitle">A visual map of the session, broken into focused learning segments to quickly jump back to the most impactful moments.</p>
 
           <div class="ch-cards">
 
-            <div class="ch-card ch-card-purple">
+            <div class="ch-card">
+              <span class="ch-card-number">1</span>
               <div class="ch-card-media">
-                <img src="https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?w=400&h=240&fit=crop" alt="Tutoring session - Reading Nonfiction">
+                <img src="https://images.unsplash.com/photo-1588196749597-9ff075ee6b5b?w=600&h=340&fit=crop" alt="Tutoring session - Reading Nonfiction" class="ch-card-thumb">
                 <div class="ch-card-play">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="white"><polygon points="8,5 20,12 8,19"/></svg>
+                  <svg viewBox="0 0 24 24" width="28" height="28" fill="white"><polygon points="8,5 20,12 8,19"/></svg>
                 </div>
-                <span class="ch-card-badge ch-badge-purple">Chapter 1</span>
-              </div>
-              <div class="ch-card-body">
-                <span class="ch-card-pill ch-pill-purple">Exploring Nonfiction: Reading Tricks</span>
-                <h4 class="ch-card-title">Reading Nonfiction: Writing Tricks</h4>
-                <ul class="ch-card-list">
-                  <li>Coral used features, text structures, & reading strategies to discuss how authors select their writing strategies.</li>
-                  <li>Coral asked insightful questions about the texts.</li>
-                </ul>
-                <button class="ch-cta ch-cta-purple">Explore This Chapter</button>
-              </div>
-            </div>
-
-            <div class="ch-card ch-card-teal">
-              <div class="ch-card-media">
-                <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=400&h=240&fit=crop" alt="Tutoring session - Homophones">
-                <div class="ch-card-play">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="white"><polygon points="8,5 20,12 8,19"/></svg>
+                <span class="ch-card-badge">Chapter 1</span>
+                <div class="ch-card-webcam">
+                  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&h=120&fit=crop&crop=face" alt="Tutor webcam">
                 </div>
-                <span class="ch-card-badge ch-badge-teal">Chapter 2</span>
-              </div>
-              <div class="ch-card-body">
-                <span class="ch-card-pill ch-pill-teal">Discovering Homophones</span>
-                <h4 class="ch-card-title">Discovering Homophones</h4>
-                <ul class="ch-card-list">
-                  <li>Coral accurately matched homophones and distinguished between commonly confused words.</li>
-                  <li>Minigames</li>
-                </ul>
-                <button class="ch-cta ch-cta-teal">Explore This Chapter</button>
-              </div>
-            </div>
-
-            <div class="ch-card ch-card-green">
-              <div class="ch-card-media">
-                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&h=240&fit=crop" alt="Tutoring session - Prefixes and Suffixes">
-                <div class="ch-card-play">
-                  <svg viewBox="0 0 24 24" width="22" height="22" fill="white"><polygon points="8,5 20,12 8,19"/></svg>
+                <div class="ch-card-timestamp">
+                  <span class="ch-ts-time">0:00</span>
+                  <span class="ch-ts-jump">Jump</span>
+                  <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12l4-4-4-4"/></svg>
                 </div>
-                <span class="ch-card-badge ch-badge-green">Chapter 3</span>
               </div>
               <div class="ch-card-body">
                 <div class="ch-card-title-row">
-                  <span class="ch-card-pill ch-pill-green">Exploring Prefixes and Suffixes</span>
-                  <span class="ch-lesson-tag">Tier 1&nbsp;&nbsp;<span class="ch-tag-dot">●</span></span>
+                  <h4 class="ch-card-title">Reading Nonfiction: Walking Sticks</h4>
+                  <span class="ch-card-duration">6M</span>
                 </div>
-                <h4 class="ch-card-title">Exploring Prefixes and Suffixes</h4>
                 <ul class="ch-card-list">
-                  <li>Coral learned to modify words by using prefixes (like "un-" and "re-") and suffixes ("-ing," "-tion").</li>
-                  <li>Understanding the role of a prefix that can change a word's meaning and creating new words was learned.</li>
-                  <li>Coral practiced new words from root words and base words and is now able to decode and read complex words.</li>
+                  <li>Jonah identified key characteristics of walking sticks.</li>
+                  <li>He practiced reading aloud with fluency.</li>
+                  <li>Jonah asked insightful questions about the text.</li>
                 </ul>
-                <button class="ch-cta ch-cta-green">Explore This Chapter</button>
+                <button class="ch-cta">Replay this chapter &nbsp;&rarr;</button>
+              </div>
+            </div>
+
+            <div class="ch-card">
+              <span class="ch-card-number">2</span>
+              <div class="ch-card-media">
+                <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=600&h=340&fit=crop" alt="Tutoring session - Homophones" class="ch-card-thumb">
+                <div class="ch-card-play">
+                  <svg viewBox="0 0 24 24" width="28" height="28" fill="white"><polygon points="8,5 20,12 8,19"/></svg>
+                </div>
+                <span class="ch-card-badge">Chapter 2</span>
+                <div class="ch-card-webcam">
+                  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&h=120&fit=crop&crop=face" alt="Tutor webcam">
+                </div>
+                <div class="ch-card-timestamp">
+                  <span class="ch-ts-time">6:01</span>
+                  <span class="ch-ts-jump">Jump</span>
+                  <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12l4-4-4-4"/></svg>
+                </div>
+              </div>
+              <div class="ch-card-body">
+                <div class="ch-card-title-row">
+                  <h4 class="ch-card-title">Discovering Homophones</h4>
+                  <span class="ch-card-duration">12M 59S</span>
+                </div>
+                <ul class="ch-card-list">
+                  <li>Identified homophones like 'sea' and 'see.'</li>
+                  <li>Matched words with similar sounds but different meanings.</li>
+                  <li>Practiced using homophones in sentences.</li>
+                </ul>
+                <button class="ch-cta">Replay this chapter &nbsp;&rarr;</button>
+              </div>
+            </div>
+
+            <div class="ch-card">
+              <span class="ch-card-number">3</span>
+              <div class="ch-card-media">
+                <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&h=340&fit=crop" alt="Tutoring session - Spelling Patterns" class="ch-card-thumb">
+                <div class="ch-card-play">
+                  <svg viewBox="0 0 24 24" width="28" height="28" fill="white"><polygon points="8,5 20,12 8,19"/></svg>
+                </div>
+                <span class="ch-card-badge">Chapter 3</span>
+                <div class="ch-card-webcam">
+                  <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=120&h=120&fit=crop&crop=face" alt="Tutor webcam">
+                </div>
+                <div class="ch-card-timestamp">
+                  <span class="ch-ts-time">19:00</span>
+                  <span class="ch-ts-jump">Jump</span>
+                  <svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 12l4-4-4-4"/></svg>
+                </div>
+              </div>
+              <div class="ch-card-body">
+                <div class="ch-card-title-row">
+                  <h4 class="ch-card-title">Spelling Patterns &amp; Word Families</h4>
+                  <span class="ch-card-duration">8M 30S</span>
+                </div>
+                <ul class="ch-card-list">
+                  <li>Grouped words by shared spelling patterns.</li>
+                  <li>Applied rules to decode unfamiliar words.</li>
+                  <li>Completed a spelling challenge with high accuracy.</li>
+                </ul>
+                <button class="ch-cta">Replay this chapter &nbsp;&rarr;</button>
               </div>
             </div>
 
@@ -327,42 +467,42 @@
         <div class="features-grid">
           <div class="feature-pill">
             <svg class="feature-check" viewBox="0 0 20 20" width="14" height="14">
-              <circle cx="10" cy="10" r="10" fill="#43a047"/>
+              <circle cx="10" cy="10" r="10" fill="#218EFF"/>
               <polyline points="6,10 9,13 14,7" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <span>Weekly Tutoring Sessions</span>
           </div>
           <div class="feature-pill">
             <svg class="feature-check" viewBox="0 0 20 20" width="14" height="14">
-              <circle cx="10" cy="10" r="10" fill="#43a047"/>
+              <circle cx="10" cy="10" r="10" fill="#218EFF"/>
               <polyline points="6,10 9,13 14,7" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <span>Comprehensive Diagnostic</span>
           </div>
           <div class="feature-pill">
             <svg class="feature-check" viewBox="0 0 20 20" width="14" height="14">
-              <circle cx="10" cy="10" r="10" fill="#43a047"/>
+              <circle cx="10" cy="10" r="10" fill="#218EFF"/>
               <polyline points="6,10 9,13 14,7" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <span>Custom Study Plan</span>
           </div>
           <div class="feature-pill">
             <svg class="feature-check" viewBox="0 0 20 20" width="14" height="14">
-              <circle cx="10" cy="10" r="10" fill="#43a047"/>
+              <circle cx="10" cy="10" r="10" fill="#218EFF"/>
               <polyline points="6,10 9,13 14,7" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <span>Progress Tracking</span>
           </div>
           <div class="feature-pill">
             <svg class="feature-check" viewBox="0 0 20 20" width="14" height="14">
-              <circle cx="10" cy="10" r="10" fill="#43a047"/>
+              <circle cx="10" cy="10" r="10" fill="#218EFF"/>
               <polyline points="6,10 9,13 14,7" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <span>Practice Tests &amp; Assignments</span>
           </div>
           <div class="feature-pill">
             <svg class="feature-check" viewBox="0 0 20 20" width="14" height="14">
-              <circle cx="10" cy="10" r="10" fill="#43a047"/>
+              <circle cx="10" cy="10" r="10" fill="#218EFF"/>
               <polyline points="6,10 9,13 14,7" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
             <span>Flexible Scheduling</span>
@@ -446,27 +586,142 @@
 
   <script>
     (function() {
+      var tabPanels = document.querySelectorAll('.tab-panel');
       var navBtns = document.querySelectorAll('.session-nav-btn');
       var panels = document.querySelectorAll('.session-panels .sub-card');
-      var dots = document.querySelectorAll('.carousel-dot');
       var panelsContainer = document.querySelector('.session-panels');
-      var scrollTimeout;
 
       function isMobilePreview() {
         return document.querySelector('.preview-frame').classList.contains('preview-mobile');
       }
 
+      // Tab bar interaction — show/hide corresponding content panels
+      document.querySelectorAll('.tab').forEach(function(tab) {
+        tab.addEventListener('click', function() {
+          document.querySelectorAll('.tab').forEach(function(t) { t.classList.remove('tab-active'); });
+          tab.classList.add('tab-active');
+
+          var tabName = tab.textContent.trim();
+          tabPanels.forEach(function(panel) {
+            panel.style.display = (panel.dataset.tab === tabName) ? '' : 'none';
+          });
+        });
+      });
+
+      // Student testimonial data
+      var students = {
+        'Alex M.': {
+          quote: '"My son was stuck at an 1120 and feeling defeated. Within weeks of working with his Varsity Tutors tutor, he found strategies that actually clicked. The personalized approach made all the difference — he walked into test day calm and confident."',
+          avatar: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&h=100&fit=crop&crop=face',
+          role: 'Varsity Tutors Parent',
+          scoreImprovement: '260',
+          scoreFrom: '1120',
+          scoreTo: '1380',
+          chartPoints: '60,115 175,105 290,95 405,70 480,35',
+          dotYs: [115, 105, 95, 70, 35]
+        },
+        'Sarah T.': {
+          quote: '"I never thought I could break 1300, but my tutor showed me exactly where I was losing points and how to fix it. The weekly sessions built real momentum — each practice test felt easier than the last. I ended up surpassing my goal by 40 points!"',
+          avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face',
+          role: 'SAT Student',
+          scoreImprovement: '310',
+          scoreFrom: '1060',
+          scoreTo: '1370',
+          chartPoints: '60,120 175,110 290,85 405,55 480,28',
+          dotYs: [120, 110, 85, 55, 28]
+        },
+        'David R.': {
+          quote: '"Varsity Tutors matched David with a tutor who genuinely understood his learning style. Instead of drilling practice tests endlessly, they focused on building his conceptual foundation. The results speak for themselves — we couldn\'t be happier."',
+          avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face',
+          role: 'Varsity Tutors Parent',
+          scoreImprovement: '220',
+          scoreFrom: '1150',
+          scoreTo: '1370',
+          chartPoints: '60,110 175,105 290,90 405,65 480,32',
+          dotYs: [110, 105, 90, 65, 32]
+        },
+        'Emma L.': {
+          quote: '"The math section was my biggest obstacle — I\'d freeze up on word problems every time. My tutor broke everything down into repeatable frameworks I could actually use under pressure. I went from dreading math to finishing with time to spare."',
+          avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face',
+          role: 'SAT Student',
+          scoreImprovement: '280',
+          scoreFrom: '1100',
+          scoreTo: '1380',
+          chartPoints: '60,118 175,108 290,88 405,60 480,30',
+          dotYs: [118, 108, 88, 60, 30]
+        },
+        'Marcus J.': {
+          quote: '"As a student-athlete with a packed schedule, I needed flexibility. Varsity Tutors fit sessions around my practices, and my tutor always came prepared with exactly what I needed to work on. I raised my score enough to unlock scholarship opportunities I never expected."',
+          avatar: 'https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&h=100&fit=crop&crop=face',
+          role: 'SAT Student',
+          scoreImprovement: '240',
+          scoreFrom: '1090',
+          scoreTo: '1330',
+          chartPoints: '60,122 175,112 290,98 405,72 480,40',
+          dotYs: [122, 112, 98, 72, 40]
+        }
+      };
+
+      var dotXs = [60, 175, 290, 405, 480];
+
+      function updateTestimonial(name) {
+        var data = students[name];
+        if (!data) return;
+
+        var testimonialCol = document.querySelector('.testimonial-column');
+        var scoreCol = document.querySelector('.score-column');
+
+        testimonialCol.classList.add('is-swapping');
+        scoreCol.classList.add('is-swapping');
+
+        setTimeout(function() {
+          var quote = document.querySelector('.testimonial-quote');
+          var avatar = document.querySelector('.testimonial-avatar');
+          var authorName = document.querySelector('.testimonial-author-name');
+          var authorRole = document.querySelector('.testimonial-author-role');
+          var scoreNum = document.querySelector('.score-number');
+          var scoreFrom = document.querySelector('.score-from');
+          var scoreTo = document.querySelector('.score-to');
+          var chartLine = document.querySelector('.chart-line');
+          var chartDots = document.querySelectorAll('.chart-dot');
+
+          quote.textContent = data.quote;
+          avatar.src = data.avatar;
+          avatar.alt = name;
+          authorName.textContent = name;
+          authorRole.textContent = data.role;
+          scoreNum.textContent = data.scoreImprovement;
+          scoreFrom.textContent = data.scoreFrom;
+          scoreTo.textContent = data.scoreTo;
+          chartLine.setAttribute('points', data.chartPoints);
+
+          chartDots.forEach(function(dot, i) {
+            dot.setAttribute('cx', dotXs[i]);
+            dot.setAttribute('cy', data.dotYs[i]);
+          });
+
+          testimonialCol.classList.remove('is-swapping');
+          scoreCol.classList.remove('is-swapping');
+        }, 300);
+      }
+
+      // Student pill interaction (desktop)
+      document.querySelectorAll('.student-pill').forEach(function(pill, idx) {
+        pill.addEventListener('click', function() {
+          document.querySelectorAll('.student-pill').forEach(function(p) { p.classList.remove('student-pill-active'); });
+          pill.classList.add('student-pill-active');
+          updateTestimonial(pill.textContent.trim());
+          goToSlide(idx);
+        });
+      });
+
+      // Session sub-panel navigation
       function setActivePanel(index) {
         navBtns.forEach(function(b) { b.classList.remove('session-nav-btn-active'); });
         navBtns[index].classList.add('session-nav-btn-active');
 
-        dots.forEach(function(d) { d.classList.remove('carousel-dot-active'); });
-        dots[index].classList.add('carousel-dot-active');
-
-        if (!isMobilePreview()) {
-          panels.forEach(function(card) { card.classList.remove('sub-card-active'); });
-          panels[index].classList.add('sub-card-active');
-        }
+        panels.forEach(function(card) { card.classList.remove('sub-card-active'); });
+        panels[index].classList.add('sub-card-active');
       }
 
       navBtns.forEach(function(btn, i) {
@@ -475,25 +730,150 @@
         });
       });
 
-      dots.forEach(function(dot) {
-        dot.addEventListener('click', function() {
-          var idx = parseInt(dot.dataset.index);
-          setActivePanel(idx);
-          panels[idx].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' });
+      // ── Mobile Testimonial Carousel ──────────────────────
+      var carouselTrack = document.querySelector('.testimonial-carousel-track');
+      var carouselDotsContainer = document.querySelector('.testimonial-carousel-dots');
+      var prevBtn = document.querySelector('.testimonial-carousel-prev');
+      var nextBtn = document.querySelector('.testimonial-carousel-next');
+      var studentNames = Object.keys(students);
+      var currentSlide = 0;
+
+      function starSVG() {
+        return '<svg viewBox="0 0 20 20" width="14" height="14" fill="#f59e0b"><path d="M10 1l2.39 4.84 5.34.78-3.87 3.77.91 5.32L10 13.27l-4.77 2.51.91-5.32L2.27 6.69l5.34-.78L10 1z"/></svg>';
+      }
+
+      function buildSlide(name) {
+        var d = students[name];
+        var stars = '';
+        for (var s = 0; s < 5; s++) stars += starSVG();
+
+        var chartPointPairs = d.chartPoints.split(' ');
+        var weekLabels = ['Wk 3', 'Wk 6', 'Wk 9', 'Wk 12', 'Final'];
+        var dotsHTML = '';
+        for (var ci = 0; ci < dotXs.length; ci++) {
+          var isFinal = ci === dotXs.length - 1;
+          dotsHTML += '<circle cx="' + dotXs[ci] + '" cy="' + d.dotYs[ci] + '" r="' + (isFinal ? 6 : 5) + '" fill="' + (isFinal ? '#218EFF' : '#fff') + '" stroke="' + (isFinal ? '#fff' : '#218EFF') + '" stroke-width="2"/>';
+        }
+        var labelsHTML = '';
+        for (var li = 0; li < dotXs.length; li++) {
+          labelsHTML += '<text x="' + dotXs[li] + '" y="148" text-anchor="middle" fill="#999" font-size="11" font-family="Inter, sans-serif">' + weekLabels[li] + '</text>';
+        }
+
+        return '<div class="testimonial-slide">' +
+          '<div class="testimonial-slide-inner">' +
+            '<div class="slide-stars">' + stars + '</div>' +
+            '<blockquote class="slide-quote">' + d.quote + '</blockquote>' +
+            '<div class="slide-author">' +
+              '<img src="' + d.avatar + '" alt="' + name + '" class="slide-avatar">' +
+              '<div class="slide-author-info">' +
+                '<span class="slide-author-name">' + name + '</span>' +
+                '<span class="slide-author-role">' + d.role + '</span>' +
+              '</div>' +
+            '</div>' +
+            '<div class="slide-score-section">' +
+              '<div class="slide-score-improvement">' +
+                '<span class="slide-score-number">' + d.scoreImprovement + '</span>' +
+                '<span class="slide-score-plus">+</span>' +
+                '<span class="slide-score-label">points</span>' +
+              '</div>' +
+              '<div class="slide-score-range">' +
+                '<span class="slide-score-from">' + d.scoreFrom + '</span>' +
+                '<span class="slide-score-arrow">→</span>' +
+                '<span class="slide-score-to">' + d.scoreTo + '</span>' +
+              '</div>' +
+            '</div>' +
+            '<div class="slide-chart">' +
+              '<h3 class="slide-chart-title">SAT Score Progression</h3>' +
+              '<svg viewBox="0 0 520 160" class="slide-chart-svg" preserveAspectRatio="xMidYMid meet">' +
+                '<line x1="40" y1="130" x2="500" y2="130" stroke="#e5e7eb" stroke-width="1"/>' +
+                '<line x1="40" y1="100" x2="500" y2="100" stroke="#e5e7eb" stroke-width="0.5" stroke-dasharray="4"/>' +
+                '<line x1="40" y1="70" x2="500" y2="70" stroke="#e5e7eb" stroke-width="0.5" stroke-dasharray="4"/>' +
+                '<line x1="40" y1="40" x2="500" y2="40" stroke="#e5e7eb" stroke-width="0.5" stroke-dasharray="4"/>' +
+                '<polyline points="' + d.chartPoints + '" fill="none" stroke="#218EFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>' +
+                dotsHTML +
+                labelsHTML +
+              '</svg>' +
+            '</div>' +
+          '</div>' +
+        '</div>';
+      }
+
+      function buildCarousel() {
+        var html = '';
+        for (var i = 0; i < studentNames.length; i++) {
+          html += buildSlide(studentNames[i]);
+        }
+        carouselTrack.innerHTML = html;
+
+        var dotsHTML = '';
+        for (var i = 0; i < studentNames.length; i++) {
+          dotsHTML += '<button class="tc-dot' + (i === 0 ? ' tc-dot-active' : '') + '" data-index="' + i + '"></button>';
+        }
+        carouselDotsContainer.innerHTML = dotsHTML;
+
+        carouselDotsContainer.querySelectorAll('.tc-dot').forEach(function(dot) {
+          dot.addEventListener('click', function() {
+            goToSlide(parseInt(dot.dataset.index));
+          });
         });
+      }
+
+      function goToSlide(index) {
+        if (index < 0 || index >= studentNames.length) return;
+        currentSlide = index;
+        carouselTrack.style.transform = 'translateX(-' + (index * 100) + '%)';
+
+        carouselDotsContainer.querySelectorAll('.tc-dot').forEach(function(d, i) {
+          d.classList.toggle('tc-dot-active', i === index);
+        });
+
+        prevBtn.disabled = index === 0;
+        nextBtn.disabled = index === studentNames.length - 1;
+
+        // Sync the desktop pills too
+        document.querySelectorAll('.student-pill').forEach(function(p, i) {
+          p.classList.toggle('student-pill-active', i === index);
+        });
+        updateTestimonial(studentNames[index]);
+      }
+
+      prevBtn.addEventListener('click', function() { goToSlide(currentSlide - 1); });
+      nextBtn.addEventListener('click', function() { goToSlide(currentSlide + 1); });
+
+      // Touch swipe support
+      var touchStartX = 0;
+      var touchDeltaX = 0;
+      var isSwiping = false;
+
+      carouselTrack.addEventListener('touchstart', function(e) {
+        touchStartX = e.touches[0].clientX;
+        isSwiping = true;
+        carouselTrack.style.transition = 'none';
+      }, { passive: true });
+
+      carouselTrack.addEventListener('touchmove', function(e) {
+        if (!isSwiping) return;
+        touchDeltaX = e.touches[0].clientX - touchStartX;
+        var offset = -(currentSlide * 100) + (touchDeltaX / carouselTrack.offsetWidth) * 100;
+        carouselTrack.style.transform = 'translateX(' + offset + '%)';
+      }, { passive: true });
+
+      carouselTrack.addEventListener('touchend', function() {
+        isSwiping = false;
+        carouselTrack.style.transition = 'transform 0.4s cubic-bezier(0.4, 0, 0.2, 1)';
+        var threshold = 50;
+        if (touchDeltaX < -threshold && currentSlide < studentNames.length - 1) {
+          goToSlide(currentSlide + 1);
+        } else if (touchDeltaX > threshold && currentSlide > 0) {
+          goToSlide(currentSlide - 1);
+        } else {
+          goToSlide(currentSlide);
+        }
+        touchDeltaX = 0;
       });
 
-      panelsContainer.addEventListener('scroll', function() {
-        if (!isMobilePreview()) return;
-        clearTimeout(scrollTimeout);
-        scrollTimeout = setTimeout(function() {
-          var containerLeft = panelsContainer.scrollLeft;
-          var containerWidth = panelsContainer.offsetWidth;
-          var idx = Math.round(containerLeft / containerWidth);
-          idx = Math.max(0, Math.min(idx, panels.length - 1));
-          setActivePanel(idx);
-        }, 50);
-      });
+      buildCarousel();
+      goToSlide(0);
 
       // Device toggle (Desktop / Mobile)
       document.querySelectorAll('.device-btn').forEach(function(btn) {
@@ -504,24 +884,21 @@
           btn.classList.add('device-btn-active');
 
           var frame = document.querySelector('.preview-frame');
+          var activeIdx = 0;
+          navBtns.forEach(function(b, i) {
+            if (b.classList.contains('session-nav-btn-active')) activeIdx = i;
+          });
+
           if (btn.dataset.device === 'mobile') {
             frame.classList.add('preview-mobile');
             document.body.classList.add('mobile-preview-active');
-            var activeIdx = 0;
-            navBtns.forEach(function(b, i) {
-              if (b.classList.contains('session-nav-btn-active')) activeIdx = i;
-            });
-            requestAnimationFrame(function() {
-              panels[activeIdx].scrollIntoView({ block: 'nearest', inline: 'start' });
-            });
           } else {
             frame.classList.remove('preview-mobile');
             document.body.classList.remove('mobile-preview-active');
-            var activeIdx = 0;
-            navBtns.forEach(function(b, i) {
-              if (b.classList.contains('session-nav-btn-active')) activeIdx = i;
-            });
-            panels.forEach(function(card) { card.classList.remove('sub-card-active'); });
+          }
+
+          panels.forEach(function(card) { card.classList.remove('sub-card-active'); });
+          if (panels[activeIdx]) {
             panels[activeIdx].classList.add('sub-card-active');
           }
         });
